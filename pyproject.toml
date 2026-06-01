@@ -1,0 +1,11 @@
+[project]
+name = "sound-speed-analysis"
+version = "1.0.0"
+description = "Chirp + lock-in phase analysis for stereo acoustic sound speed measurement"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = [
+    "numpy",
+    "pillow",
+]

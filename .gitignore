@@ -1,0 +1,53 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Analysis output folders
+analysis*/
+a_ana/analysis_*/
+well/analysis_*/
+well/simulated_*/
+
+# Audio recordings (large binary)
+*.m4a
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Generated plots
+*.png
+spectrograms/
+converted_wav/
+a_ana/spectrograms/
+a_ana/wav/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.pdf
+*.zip
+latex/Main_fixed.*
+latex/signal_table.*
+latex/table.*
+latex/figures/
+
+# Misc
+uv.lock
+.vscode/
+.DS_Store
+Thumbs.db
